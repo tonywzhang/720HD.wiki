@@ -8,7 +8,12 @@
 | `name`            | string         | not null                       |
 | `email`           | string         | not null, indexed, unique      |
 | `password_digest` | string         | not null               |
-| `session_token`   | string         | not null, indexed, unique      |              |
+| `session_token`   | string         | not null, indexed, unique      | 
+| `photo_views`     | integer        | not null            |
+| `followers`       | integer        | not null              |
+| `following`       | integer        | not null             |
+| `location`        | string         | optional text         |
+| `affection`       | integer        | not null             |
 | `created_at`      | dateTime       | not null              |
 | `updated_at`      | dateTime       | not null              |
 
@@ -33,6 +38,7 @@
 | `title`         | string         | gallery name         |
 | `description`   | text           | optional text        |
 | `location`      | string         | optional text        |
+| `num_likes`     | integer        | not null             |
 | `created_at`    | dateTime       | not null             |
 | `updated_at`    | dateTime       | not null             |
 
