@@ -1,4 +1,4 @@
-Welcome to the 720Pics wiki!
+## Welcome to the 720Pics wiki!
 
 # 720Pics Design Documents
 
