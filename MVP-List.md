@@ -5,16 +5,17 @@
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (uploading photos & creating likes)
-## 3. Photos (08/10/2018, 3 days)
+## 3. Post Pictures (08/10/2018, 2 days)
 * Logged in users can upload photos
 * Users can view a group of photos
 * Logged in users can edit their own existing photos
-## 4. Likes (08/13/2018, 2 days)
-* Logged in users can 'like' photos
-* The like count is displayed for each photos
-## 5. Dashboard and Profile (08/14/2018, 1 day)
+## 4. Follows (08/12/2018, 2 days)
+* Logged in users can follow other users
+* The follower count is displayed for each user
+## 5. Home Feed (08/14/2018, 2 day)
 * Users have a private dashboard of other user's photos
 * Users have a public profile of their own photos
-## 6. Search Users (08/15/2018, 1 day)
+## 6. Profile Page (08/15/2018, 1 day)
 * Users can search for other users through text to see that user's profile
+* Users can see their own profile
 ## 7. Production README (08/16/2018, 0.5 days)
