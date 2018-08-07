@@ -1,5 +1,5 @@
 ```js
-
+{
 entities: {
   photos: {
     1: {
@@ -33,9 +33,7 @@ entities: {
       id: 2,
       photo_id: 2,
       user_id: 32
-    }
-
-    
+    }  
   }
   users: {
     1: {
@@ -54,13 +52,13 @@ entities: {
       email: "tonywzhang@gmail.com"
     }
   },
-  ui: {
-    loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"]
-  }
-  session: {currentUserId: 32}
+ui: {
+  loading: true/false
+},
+errors: {
+ login: ["Incorrect username/password combination"]
+}
+session: {currentUserId: 32}
 }
 
 
