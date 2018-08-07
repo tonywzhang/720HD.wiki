@@ -2,7 +2,7 @@
 
 # 720Pics Design Documents
 
-* **[720Pics Live!](https://github.com/tonywzhang/720Pics/wiki)**
+ **[720Pics Live!](https://github.com/tonywzhang/720Pics/wiki)**
 
 
 * [MVP List](https://github.com/tonywzhang/720Pics/wiki/MVP-List)
