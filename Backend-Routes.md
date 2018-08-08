@@ -7,15 +7,8 @@
 * `POST /api/users` - sign up
 
 ### `session`
-* `POST /api/session - log in
-* `DELETE /api/session - log out
-
-### `galleries`
-* `GET /api/galleries` - returns relevant galleries (filtered by data/params)
-* `GET /api/galleries/:id` - returns gallery
-* `POST /api/galleries` - creates a gallery
-* `PATCH /api/galleries/:id` - edit a gallery
-* `DELETE /api/galleries/:id` - remove a chirp
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
 
 ### `photos`
 * `GET /api/photos` - returns relevant photos (filtered by data/params)
