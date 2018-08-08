@@ -51,12 +51,12 @@
 
 **Galleries Table**
 
-| colName         |  dataType      |       details        | 
+| col_Name         |  data_Type      |       details        | 
 | -------------   |:-------------: | ------------------:  |
 | `id`            | integer        | not null, primary key|
 | `author_id`     | integer      | not null,indexed, foreign key|
 | `title`         | string         | gallery name         |
 | `description`   | text           | optional text        |
 | `location`      | string         | optional text        |
-| `created_at`    | dateTime       | not null             |
-| `updated_at`    | dateTime       | not null             |
+| `created_at`    | datetime       | not null             |
+| `updated_at`    | datetime       | not null             |
