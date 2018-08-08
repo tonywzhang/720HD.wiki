@@ -20,10 +20,9 @@
 | -------------   |:-------------: | ------------------:  |
 | `id`            | integer        | not null, primary key|
 | `author_id`     | integer        | not null,indexed, foreign key|
-| `title`         | string         | gallery name         |
+| `title`         | string         | not null, defaults to 'untitled     |
 | `description`   | text           | optional text        |
 | `location`      | string         | optional text        |
-| `num_likes`     | integer        | not null             |
 | `created_at`    | datetime       | not null             |
 | `updated_at`    | datetime       | not null             |
 
