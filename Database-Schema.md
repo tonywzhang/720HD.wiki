@@ -5,8 +5,7 @@
 | **col_Name**          | **data_Type**      |       **details**                  | 
 | -------------     |:-------------: | --------------------:          |
 | `id`              | integer        | not null, primary key          |
-| `name`            | string         | not null                       |
-| `email`           | string         | not null, indexed, unique      |
+| `username`            | string         | not null, unique                       |
 | `password_digest` | string         | not null               |
 | `session_token`   | string         | not null, indexed, unique      | 
 | `location`        | string         | optional text         |
