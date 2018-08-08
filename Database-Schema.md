@@ -20,7 +20,7 @@
 | -------------   |:-------------: | ------------------:  |
 | `id`            | integer        | not null, primary key|
 | `author_id`     | integer        | not null,indexed, foreign key|
-| `title`         | string         | not null, defaults to 'untitled     |
+| `title`         | string         | not null, defaults to 'Untitled'     |
 | `description`   | text           | optional text        |
 | `location`      | string         | optional text        |
 | `created_at`    | datetime       | not null             |
