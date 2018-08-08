@@ -18,6 +18,6 @@
 * `DELETE /api/photos/:id` - remove a photos
 
 ### `likes`
-* POST /api/photos/:photo_id/likes - like a photos
-* DELETE /api/photos/:photo_id/likes - unlike a photos
+* `POST /api/photos/:photo_id/likes` - like a photos
+* `DELETE /api/photos/:photo_id/likes` - unlike a photos
 
