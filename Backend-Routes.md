@@ -4,6 +4,7 @@
 ## API Endpoints
 ### `users`
 * `GET /api/users` - returns user information regarding likes, followers, following, total photos, etc.
+* `SHOW /api/users` - renders show page
 * `POST /api/users` - sign up
 
 ### `session`
