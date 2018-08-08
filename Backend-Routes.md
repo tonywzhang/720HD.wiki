@@ -21,3 +21,6 @@
 * `POST /api/photos/:photo_id/likes` - like a photos
 * `DELETE /api/photos/:photo_id/likes` - unlike a photos
 
+### `follows`
+* `POST /api/users/:user_id/follows` - follows a user
+* `DELETE /api/users/:user_id/follows` - unfollows a user
