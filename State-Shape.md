@@ -35,6 +35,16 @@
         userId: 32
       }  
     }
+    follows: {
+      1: {
+        id: 1,
+        userId: 32
+      },
+      2: {
+        id: 2,
+        userId: 32
+      }  
+    }
     users: {
       1: {
           id: 1,
