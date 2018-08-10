@@ -1,6 +1,6 @@
 **General Schema for "720PICS"**
 
-**Users Table**
+**`Users Table`**
 
 | **col_Name**          | **data_Type**      |       **details**                  | 
 | -------------     |:-------------: | --------------------:          |
@@ -14,7 +14,7 @@
 | `updated_at`      | datetime       | not null              |
 
 
-**Photos Table**
+**`Photos Table`**
 
 | **col_Name**         |  **data_Type**      |       **details**        | 
 | -------------   |:-------------: | ------------------:  |
@@ -26,7 +26,7 @@
 | `created_at`    | datetime       | not null             |
 | `updated_at`    | datetime       | not null             |
 
-**Likes Join Table**
+**`Likes Join Table`**
 
 | **col_Name**       | **data_Type**      |       **details**         | 
 | -------------  |:-------------: | --------------------: |
@@ -36,7 +36,7 @@
 | `created_at`   | dateTime       | not null              |
 | `updated_at`   | dateTime       | not null              |
 
-**Follows Join Table**
+**`Follows Join Table`**
 
 | **col_Name**       | **data_Type**      |       **details**         | 
 | -------------  |:-------------: | --------------------: |
