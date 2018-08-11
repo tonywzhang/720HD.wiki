@@ -1,4 +1,4 @@
-720Pics, a 500px clone, is a social media application that allows users to publicly share photos that they have taken that can be viewed and liked by other users.
+720HD, a 500px clone, is a social media application that allows users to publicly share photos that they have taken that can be viewed and liked by other users.
 
 ## 1. Hosting on Heroku (08/07/2018)
 
