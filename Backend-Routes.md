@@ -14,13 +14,13 @@
 ### `photos`
 * `GET /api/photos` - returns relevant photos (filtered by data/params)
 * `GET /api/photos/:id` - returns photos
-* `POST /api/photos` - creates a photos
-* `PATCH /api/photos/:id` - edit a photos
-* `DELETE /api/photos/:id` - remove a photos
+* `POST /api/photos` - creates a photo
+* `PATCH /api/photos/:id` - edit a photo
+* `DELETE /api/photos/:id` - remove a photo
 
 ### `likes`
-* `POST /api/photos/:photo_id/likes` - like a photos
-* `DELETE /api/photos/:photo_id/likes` - unlike a photos
+* `POST /api/photos/:photo_id/likes` - like a photo
+* `DELETE /api/photos/:photo_id/likes` - unlike a photo
 
 ### `follows`
 * `POST /api/users/:user_id/follows` - follows a user
