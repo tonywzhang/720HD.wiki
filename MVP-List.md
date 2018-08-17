@@ -32,5 +32,3 @@
 * The follower count is displayed for each user
 
 ## 7. Production README (08/17/2018, 0.5 days)
-
-index on [:key, :key], unique: true
