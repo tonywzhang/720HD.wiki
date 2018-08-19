@@ -2,7 +2,7 @@
 
 # 720HD Design Documents
 
- **[720HDLive!](http://i720hd.herokuapp.com/)**
+ **[720 HDLive!](http://i720hd.herokuapp.com/)**
 
 
 * [MVP List](https://github.com/tonywzhang/720HD/wiki/MVP-List)
