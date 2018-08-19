@@ -1,8 +1,8 @@
-## Welcome to the 720Pics wiki!
+## Welcome to the 720HD wiki!
 
-# 720Pics Design Documents
+# 720HDDesign Documents
 
- **[720Pics Live!](https://github.com/tonywzhang/720Pics/wiki)**
+ **[720HDLive!](http://i720hd.herokuapp.com/)**
 
 
 * [MVP List](https://github.com/tonywzhang/720Pics/wiki/MVP-List)
